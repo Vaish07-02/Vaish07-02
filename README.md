@@ -78,48 +78,24 @@ I enjoy developing REST APIs, integrating frontend and backend systems, working 
 
 ## 💼 Featured Projects
 
-### 1. SalesSavvy – Full Stack E-Commerce Application
 
-**Tech Stack:** Java | Spring Boot | React.js | MySQL | JWT | REST APIs
-
-* Developed a full-stack e-commerce application with frontend and backend integration.
-* Implemented REST APIs for application functionality.
-* Developed product catalogue and category management.
-* Implemented shopping cart functionality.
-* Integrated JWT-based authentication.
-* Used MySQL for persistent data storage.
-
-🔗 **[GitHub Repository – SalesSavvy](https://github.com/Vaish07-02/SalesSavvy-Ecommerce)**
 
 ---
 
-### 2. AI-Driven Review Monitoring & Price Negotiation System
+### 2. Fake Product Detection with AI Chatbot
 
-**Tech Stack:** Python | Flask | React.js | Machine Learning | Playwright
+**Tech Stack:** Python | Flask | React.js | Machine Learning | MongoDB | Playwright
 
-* Developed a system to identify potentially fake and genuine product reviews.
-* Integrated machine learning models for review classification.
-* Used Playwright for collecting product reviews.
-* Developed backend functionality using Flask.
-* Built an interactive frontend using React.js.
-* Implemented confidence-score-based review predictions.
-* Developed chatbot functionality for product price negotiation.
+- Developed an AI-powered system to identify potentially fake and genuine product reviews.
+- Integrated machine learning models for automated review classification.
+- Used Playwright for automated product review collection.
+- Built REST API functionality using Flask.
+- Developed an interactive frontend using React.js.
+- Implemented confidence-score-based review predictions.
+- Integrated an AI chatbot for product comparison and price negotiation.
+- Used MongoDB for storing application data.
 
-🔗 **[GitHub Repository – AI Review Monitoring System](https://github.com/Vaish07-02/AI-Driven-Review-Monitoring-System-and-Price-Negotiating-System)**
-
----
-
-### 3. Personal Expense Tracker
-
-**Tech Stack:** Flutter | Dart | SQLite
-
-* Developed a Flutter-based personal expense tracking application.
-* Used SQLite for local database management.
-* Implemented expense recording and transaction management.
-* Focused on building a simple and user-friendly application.
-
-🔗 **[GitHub Repository – Personal Expense Tracker](https://github.com/Vaish07-02/personal_expense_tracker_app)**
-
+🔗 **[GitHub Repository – Fake Product Detection with AI Chatbot](https://github.com/Vaish07-02/Fake_Product_Detection_With_AI_Chatbot)**
 ---
 
 ### 4. Chair Store – E-Commerce Website
