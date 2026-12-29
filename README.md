@@ -77,8 +77,20 @@ I enjoy developing REST APIs, integrating frontend and backend systems, working 
 ---
 
 ## 💼 Featured Projects
+### 1. Fake Product Detection with AI Chatbot
 
+**Tech Stack:** Python | Flask | React.js | Machine Learning | MongoDB | Playwright
 
+- Developed an AI-powered system to identify potentially fake and genuine product reviews.
+- Integrated machine learning models for automated review classification.
+- Used Playwright for automated product review collection.
+- Built REST API functionality using Flask.
+- Developed an interactive frontend using React.js.
+- Implemented confidence-score-based review predictions.
+- Integrated an AI chatbot for product comparison and price negotiation.
+- Used MongoDB for storing application data.
+
+🔗 **[GitHub Repository – Fake Product Detection with AI Chatbot](https://github.com/Vaish07-02/Fake_Product_Detection_With_AI_Chatbot)**
 
 ---
 
@@ -96,21 +108,23 @@ I enjoy developing REST APIs, integrating frontend and backend systems, working 
 - Used MongoDB for storing application data.
 
 🔗 **[GitHub Repository – Fake Product Detection with AI Chatbot](https://github.com/Vaish07-02/Fake_Product_Detection_With_AI_Chatbot)**
----
 
-### 4. Chair Store – E-Commerce Website
+---
+### 3. Chair Store – E-Commerce Website
 
 **Tech Stack:** HTML | CSS | JavaScript
 
-* Developed an e-commerce website with product presentation and frontend interactions.
-* Implemented interactive web elements using JavaScript.
-* Practised DOM manipulation and responsive frontend development.
+- Developed a responsive furniture e-commerce website with product listings and interactive UI elements.
+- Implemented JavaScript functionality for navigation, search interface, and interactive components.
+- Applied responsive web design principles to provide a user-friendly experience across different screen sizes.
+- Deployed the website using GitHub Pages.
 
-🔗 **[View Chair Store Project on LinkedIn](https://lnkd.in/p/dJ_3UxPS)**
+🔗 **GitHub Repository:** https://github.com/Vaish07-02/chair-store
 
+🌐 **Live Website:** https://vaish07-02.github.io/chair-store/
 ---
 
-### 5. Solar Irrigation System
+### 4. Solar Irrigation System
 
 **Project Area:** Solar Energy | Irrigation Technology
 
