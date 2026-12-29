@@ -1,6 +1,6 @@
 # Hi, I'm Vaishnavi Gopal Nayak 👋
 
-### Full Stack Developer | Backend Development | Java & React
+### Full Stack Developer | Backend Development | Java 
 
 🎓 B.E. Graduate in Artificial Intelligence and Data Science | 2026
 
